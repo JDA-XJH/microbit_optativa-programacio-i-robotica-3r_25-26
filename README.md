@@ -1,10 +1,10 @@
 ## Practica 1: 
-### Descarga aqui: [https://github.com/JDA-XJH/MicroBit_Optativa-Programacio-I-Robotica-3r_25-26/blob/master/Practica/Practica-1.hex](https://github.com/JDA-XJH/MicroBit_Optativa-Programacio-I-Robotica-3r_25-26/blob/master/Practica/Practica-1.hex)
-# Podeis ignorar todo lo de abajo(Porque esta creado automatico de [https://makecode.microbit.org](https://makecode.microbit.org)
+### Descarga aqui: [https://github.com/XJH011/Practica-1_MicroBit_Optativa-Programacio-I-Robotica-3r_25-26/blob/master/Practica/Practica-1.hex](https://github.com/XJH011/Practica-1_MicroBit_Optativa-Programacio-I-Robotica-3r_25-26/blob/master/Practica/Practica-1.hex)
+# Podeis ignorar todo lo de abajo(Porque esta creado automatico de [Makecode.MicroBit.org](https://makecode.microbit.org)
 
 
 
-> Obre aquesta pàgina a [https://jda-xjh.github.io/microbit_optativa-programacio-i-robotica-3r_25-26/](https://jda-xjh.github.io/microbit_optativa-programacio-i-robotica-3r_25-26/)
+> Obre aquesta pàgina a [https://jda-xjh.github.io/practica-1_microbit_optativa-programacio-i-robotica-3r_25-26/](https://jda-xjh.github.io/practica-1_microbit_optativa-programacio-i-robotica-3r_25-26/)
 
 ## Utilitza-ho com a extensió
 
@@ -13,7 +13,7 @@ Aquest dipòsit es pot afegir com una **extensió** a MakeCode.
 * obre [https://makecode.microbit.org/](https://makecode.microbit.org/)
 * fes clic a **Projecte nou**
 * fes clic a **Extensions** sota el menú de la roda dentada
-* cercar **https://github.com/jda-xjh/microbit_optativa-programacio-i-robotica-3r_25-26** i importar
+* cercar **https://github.com/jda-xjh/practica-1_microbit_optativa-programacio-i-robotica-3r_25-26** i importar
 
 ## Edita aquest projecte
 
@@ -21,7 +21,7 @@ Per editar aquest repositori a MakeCode.
 
 * obre [https://makecode.microbit.org/](https://makecode.microbit.org/)
 * fes clic a ** Importa** i després a ** Importa URL**
-* enganxa **https://github.com/jda-xjh/microbit_optativa-programacio-i-robotica-3r_25-26** i clica importar
+* enganxa **https://github.com/jda-xjh/practica-1_microbit_optativa-programacio-i-robotica-3r_25-26** i clica importar
 
 #### Metadades (utilitzades per a la cerca, renderització)
 
